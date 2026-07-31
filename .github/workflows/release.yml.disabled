@@ -1,3 +1,5 @@
+# Disabled inherited release workflow. It mutates branches, commits generated
+# artifacts, and creates a release; it must never run in the Xorewa fork.
 name: Release
 
 
